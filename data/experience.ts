@@ -11,9 +11,9 @@ export const experiences: Experience[] = [
     role: "Algorithm Engineer",
     period: "Apr 2026 — Present",
     bullets: [
-      "Developing backend pipelines for an LLM-as-a-judge evaluation framework that systematically scores AI agent outputs across dimensions such as accuracy, relevance, and task completion — enabling structured quality benchmarking across agent iterations.",
-      "Building backend services for a multimodal visual AI system that leverages Google Gemini to automatically tag and categorise game advertisement creatives and KOL (Key Opinion Leader) video content, followed by clustering on tag embeddings to surface content patterns and trends at scale.",
-      "Preparing and curating high-quality labelled datasets and structured annotation outputs as a data handoff pipeline to downstream ML teams for model training and fine-tuning.",
+      "Built a production FastAPI service that clusters game ad creatives and KOL videos into ranked trending topics across 20+ mobile game titles — using a multi-stage LLM pipeline (taxonomy building → assignment → quality check) powered by Google Gemini, enriched with BigQuery video metadata, with topic inheritance across weekly scheduled runs.",
+      "Developed an automated LLM-as-a-judge evaluation framework for an internal AI data assistant, scoring responses across task completeness, result correctness, clarity, and sentiment — benchmarking head-to-head against GPT-4.1, Gemini 2.5 Flash, and Doubao with bad case alerting via WeCom.",
+      "Curated and prepared high-quality labelled datasets and structured annotation outputs as a data handoff pipeline to downstream ML teams for model training and fine-tuning.",
     ],
   },
   {

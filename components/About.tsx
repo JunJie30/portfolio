@@ -35,7 +35,7 @@ export default function About() {
           </h2>
           <div className="space-y-4 text-slate-400 leading-relaxed">
             <p>
-              I&apos;m an AI Software Developer with hands-on experience building
+              I&apos;m an Algorithm Engineer with hands-on experience building
               and integrating large language model (LLM) applications into
               production-ready systems. I specialise in designing intelligent
               agents, tool integration, and prompt engineering to enable dynamic

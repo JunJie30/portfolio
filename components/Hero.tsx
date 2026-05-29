@@ -50,7 +50,7 @@ export default function Hero() {
         <FadeIn delay={0.3}>
           <p className="font-mono text-slate-400 text-sm md:text-base mb-6 tracking-wide">
             <span className="text-cyan-400">&lt;</span>
-            {"AI Software Developer"}
+            {"Algorithm Engineer"}
             <span className="text-cyan-400"> /&gt;</span>
           </p>
         </FadeIn>

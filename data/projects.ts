@@ -25,15 +25,15 @@ export const projects: Project[] = [
   {
     title: "Visual AI Content Tagging & Clustering",
     description:
-      "Backend pipeline using Google Gemini to auto-tag game ad creatives and KOL videos with semantic labels. Tag embeddings are clustered to surface content patterns and trends at scale.",
-    tags: ["Python", "Google Gemini", "Clustering", "Computer Vision", "FastAPI"],
+      "Production FastAPI service that clusters game ad creatives and KOL videos into ranked trending topics across 20+ mobile game titles. Uses a multi-stage LLM pipeline (taxonomy building → topic assignment → quality check) powered by Google Gemini — no vector embeddings. Enriches video metadata via BigQuery, persists topics across weekly runs for trend continuity, and serves results to a frontend dashboard.",
+    tags: ["Python", "FastAPI", "Google Gemini", "BigQuery", "PostgreSQL", "Docker"],
     span: 1,
   },
   {
     title: "LLM-as-a-Judge Agent Evaluation",
     description:
-      "Backend evaluation framework using LLMs as automated judges to score AI agent outputs across accuracy, relevance, and task completion — with dataset curation and structured scoring pipelines.",
-    tags: ["Python", "LLM", "Prompt Engineering", "Agent Eval", "Data Pipeline"],
+      "Automated evaluation framework for an internal AI data assistant, scoring responses across task completeness, result correctness, clarity, and user sentiment. Benchmarks the agent head-to-head against GPT-4.1, Gemini 2.5 Flash, and Doubao. Runs concurrent async pipelines, writes scores to BigQuery, and pushes bad cases to team WeCom alerts.",
+    tags: ["Python", "GPT-4.1", "Gemini", "BigQuery", "LangFuse", "RAGAS"],
     span: 1,
   },
   {
